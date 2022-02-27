@@ -17,3 +17,13 @@ Manjaro ships with most packages already installed and ready for a multilib buil
 sudo pamac install gcc
 sudo pamac install make
 ```
+
+## Building the Plugin
+
+```bash
+mkdir build
+cd build/
+cmake ../xpcPlugin/
+make
+tar -czvf xplaneconnect-lin-{distro}-{version}.tar.gz XPlaneConnect
+```
